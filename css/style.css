@@ -89,7 +89,7 @@ body {
 .join-home-section,
 .archive-preview-section {
     padding: 80px 60px;
-    overflow-x: hidden; /* added: stops sideways scrolling on small screens */
+    overflow: hidden; /* changed: clips the parallax images so they never spill out of their section */
 }
 
 .hero-content,
