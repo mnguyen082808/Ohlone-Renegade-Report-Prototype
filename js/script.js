@@ -13,6 +13,7 @@ function updateParallax() {
     let mascotMove = distanceFromCenter * mascotSpeed;
     mascotMove = Math.max(-60, Math.min(60, mascotMove));
     mascot.style.transform = "translateY(" + mascotMove + "px)";
+}
 
 
 if (!reduceMotion) {
